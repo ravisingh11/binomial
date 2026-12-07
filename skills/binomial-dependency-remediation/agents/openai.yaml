@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Dependency Remediation"
+  short_description: "Propose dependency repairs from supplied evidence"
+  default_prompt: "Use $binomial-dependency-remediation to statically review and propose dependency repairs from manifests, lockfiles and supplied dated advisory evidence while preserving metadata and unrelated versions. Use for vulnerability remediation or package drift without network access."

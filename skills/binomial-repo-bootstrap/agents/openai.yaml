@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Repo Bootstrap"
+  short_description: "Prepare self-contained local repository guidance"
+  default_prompt: "Use $binomial-repo-bootstrap to prepare local repository guidance, issue and change templates, metadata recommendations and validation plans from existing files. Use for first-pass repository setup without creating remote resources or installing tooling."

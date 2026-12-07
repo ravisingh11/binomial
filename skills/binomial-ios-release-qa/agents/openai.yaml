@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial iOS Release QA"
+  short_description: "Review iOS release QA using supplied source, artifacts, scre"
+  default_prompt: "Use $binomial-ios-release-qa with the supplied local files. Keep all work offline and report missing evidence explicitly."

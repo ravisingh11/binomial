@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Docs Sync"
+  short_description: "Keep repository docs aligned with code"
+  default_prompt: "Use $binomial-docs-sync to compare documentation with current code and report drift; make edits only when I request fixes using only supplied local files and evidence."

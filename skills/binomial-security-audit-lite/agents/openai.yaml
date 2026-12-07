@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Security Audit Lite"
+  short_description: "Review app security with redacted evidence"
+  default_prompt: "Use $binomial-security-audit-lite to perform a bounded static security review of this diff."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Data Model Migration Review"
+  short_description: "Review migration and persistence compatibility"
+  default_prompt: "Use $binomial-data-model-migration-review to inspect this repository’s schema changes, migrations, and persistence compatibility risks using only supplied local files and evidence."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Linked App Architecture Review"
+  short_description: "Review supplied app and shared-library architecture offline,"
+  default_prompt: "Use $binomial-linked-app-architecture-review with the supplied local files. Keep all work offline and report missing evidence explicitly."

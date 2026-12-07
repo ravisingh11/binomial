@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Release Readiness"
+  short_description: "Check whether a repository is ready to ship"
+  default_prompt: "Use $binomial-release-readiness to review this repository for release blockers, rollout risk, missing verification, and launch readiness issues using only supplied local files and evidence."

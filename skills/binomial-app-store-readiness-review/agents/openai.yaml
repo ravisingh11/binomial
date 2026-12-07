@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial App Store Readiness Review"
+  short_description: "Audit supplied app source, release artifacts and store-evide"
+  default_prompt: "Use $binomial-app-store-readiness-review with the supplied local files. Keep all work offline and report missing evidence explicitly."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Ruleset Governance"
+  short_description: "Review local protection exports and draft policy"
+  default_prompt: "Use $binomial-ruleset-governance to review local branch-protection and ruleset exports and draft a minimal governance change with explicit check identities, bypass scope and recovery requirements. Use for protection design without remote access or application."

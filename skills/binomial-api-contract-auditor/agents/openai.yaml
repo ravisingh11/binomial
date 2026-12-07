@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial API Contract Auditor"
+  short_description: "Compare API and SDK contracts statically"
+  default_prompt: "Use $binomial-api-contract-auditor to compare backend, client, SDK, fixture, and adapter contracts statically within the selected local roots and assess supplied results for contract drift, schema mismatches, hash drift, and decoding issues."

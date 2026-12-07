@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial TestFlight Feedback Triage"
+  short_description: "Triage supplied TestFlight feedback exports and local screen"
+  default_prompt: "Use $binomial-testflight-feedback-triage with the supplied local files. Keep all work offline and report missing evidence explicitly."

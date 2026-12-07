@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial iOS TestFlight Release Cycle"
+  short_description: "Prepare iOS beta release notes, version edits and a stage-by"
+  default_prompt: "Use $binomial-ios-testflight-release-cycle with the supplied local files. Keep all work offline and report missing evidence explicitly."

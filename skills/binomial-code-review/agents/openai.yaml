@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Code Review"
+  short_description: "Trace and assess regressions in pull requests and local diffs"
+  default_prompt: "Use $binomial-code-review to establish the comparison, trace and challenge candidate regressions, and report supported findings with verification limits."

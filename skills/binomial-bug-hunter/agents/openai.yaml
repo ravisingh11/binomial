@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Bug Hunter"
+  short_description: "Find bugs and challenge the evidence"
+  default_prompt: "Use $binomial-bug-hunter to hunt for correctness issues, challenge the evidence, and return a findings-only report."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Onboarding Doc Builder"
+  short_description: "Create clear onboarding docs from repo truth"
+  default_prompt: "Use $binomial-onboarding-doc-builder to create or refresh onboarding documentation that matches this repository’s real setup and architecture using only supplied local files and evidence."

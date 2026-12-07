@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial GitHub Actions Hardening"
+  short_description: "Review workflow trust and permissions"
+  default_prompt: "Use $binomial-github-actions-hardening to review this workflow diff and its trigger and permission boundaries."

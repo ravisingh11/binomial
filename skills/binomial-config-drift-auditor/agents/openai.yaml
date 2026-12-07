@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Config Drift Auditor"
+  short_description: "Audit config drift across environments"
+  default_prompt: "Use $binomial-config-drift-auditor to compare this repository’s code, env files, and deployment assumptions for dangerous configuration drift using only supplied local files and evidence."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Spec-Driven Development"
+  short_description: "Write local specs, plans and acceptance-linked tasks"
+  default_prompt: "Use $binomial-spec-driven-development to create coherent local requirements, design and task artifacts for substantial features, cross-client changes or risky refactors, then check acceptance coverage before scoped implementation. No preset, toolkit or companion skill is required."

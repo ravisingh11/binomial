@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Repo Admin Hygiene"
+  short_description: "Review local repository metadata and settings exports"
+  default_prompt: "Use $binomial-repo-admin-hygiene to review supplied repository-settings exports and local metadata for inconsistent labels, license declarations, defaults and governance. Draft a precise settings proposal without connecting to or changing a hosting service."

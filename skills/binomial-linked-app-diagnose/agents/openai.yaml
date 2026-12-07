@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Linked App Diagnose"
+  short_description: "Diagnose app, shared-library and recorded service-contract f"
+  default_prompt: "Use $binomial-linked-app-diagnose with the supplied local files. Keep all work offline and report missing evidence explicitly."

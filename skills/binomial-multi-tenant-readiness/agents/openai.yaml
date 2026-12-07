@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Multi-Tenant Readiness"
+  short_description: "Assess tenant isolation and launch risks"
+  default_prompt: "Use $binomial-multi-tenant-readiness to review routing, tenant lifecycle, and synthetic isolation evidence."

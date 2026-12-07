@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Commit Message Enforcer"
+  short_description: "Review commit grammar, policy, and staged changes"
+  default_prompt: "Use $binomial-commit-message-enforcer to review this message against the corresponding changes and team policy."

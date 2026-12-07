@@ -1,0 +1,17 @@
+[
+  {
+    "name": "bug",
+    "color": "d73a4a",
+    "description": "Confirmed defect"
+  },
+  {
+    "name": "enhancement",
+    "color": "a2eeef",
+    "description": "Requested capability"
+  },
+  {
+    "name": "documentation",
+    "color": "0075ca",
+    "description": "Documentation change"
+  }
+]

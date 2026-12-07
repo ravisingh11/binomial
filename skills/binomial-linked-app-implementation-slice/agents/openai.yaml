@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial Linked App Implementation Slice"
+  short_description: "Implement one bounded app/shared-library change locally with"
+  default_prompt: "Use $binomial-linked-app-implementation-slice with the supplied local files. Keep all work offline and report missing evidence explicitly."

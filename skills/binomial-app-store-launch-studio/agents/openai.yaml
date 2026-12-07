@@ -1,0 +1,4 @@
+interface:
+  display_name: "Binomial App Store Launch Studio"
+  short_description: "Prepare a local app-launch packet from supplied product fact"
+  default_prompt: "Use $binomial-app-store-launch-studio with the supplied local files. Keep all work offline and report missing evidence explicitly."
